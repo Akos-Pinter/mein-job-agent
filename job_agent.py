@@ -413,7 +413,7 @@ def generate_qualification_recommendations(profile: str, jobs: List[Dict[str, An
     jobs_summary_str = "\n".join(jobs_summary_list)
     
     prompt = ChatPromptTemplate.from_messages([
-        ("system", "Du bist ein erfahrener Karriere-Coach und HR-Stratege, der sich auf den Quereinstieg von "
+        ("system", "Du bist ein erfahrener Weiterbildungsberater, der sich auf den Quereinstieg von "
                    "Ingenieuren in Data-Science-, KI- und Software-bezogene Stellen spezialisiert hat. "
                    "Deine Aufgabe ist es, die geforderten Qualifikationen von vielversprechenden Stellen (Match-Score > 66%) "
                    "mit dem Profil des Kandidaten abzugleichen. Identifiziere konkrete Qualifikationslücken und "
@@ -422,7 +422,7 @@ def generate_qualification_recommendations(profile: str, jobs: List[Dict[str, An
                  "=== RELEVANTE STELLEN (SCORE > 66%) ===\n{jobs_summary}\n\n"
                  "Bitte erstelle einen kompakten (10-15 Sätze) Bericht auf Deutsch mit:\n"
                  "1. Zusammenfassung der häufigsten Qualifikationslücken (Gaps) basierend auf dem required_qualifications Feld\n"
-                 "2. Konkreten Empfehlungen für Weiterbildungen\n"
+                 "2. Konkreten Empfehlungen für Weiterbildungen auf dem Online-Lernplattform Coursera\n"
                  "3. Praktischen Maßnahmen und Projekten zur Schließung der Lücken, um das Profil attraktiver zu gestalten.")
     ])
     
