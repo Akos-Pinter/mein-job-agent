@@ -1,0 +1,183 @@
+=== LEBENSLAUF DES KANDIDATEN === 
+  
+Dipl.-Ing. Akos Pinter 
+Senior System Engineer & 
+Applied AI Specialist 
+
+  KURZPROFIL   
+Erfahrener Ingenieur mit 18-jähriger erfolgreicher Laufbahn bei Bosch, der fundierte Domänenexpertise mit 
+moderner Data Science verbindet. Nach einer zweijährigen intensiven Coursera-Zertifizierung und einem 
+einjährigen, dedizierten KI-Forschungs-Sabbatical (Fokus auf LLM-Agenten und ML-Modellierung) bereit, 
+komplexe datengetriebene Herausforderungen in der Praxis zu lösen.
+  TECHNISCHE KERNKOMPETENZEN   
+Künstliche Intelligenz: 
+• Machine Learning & Deep Learning: PyTorch, TensorFlow, Scikit-Learn, XGBoost, LightGBM, CatBoost, 
+RealMLP, Convolutional Neural Networks (CNN), Generative Adversarial Networks (GANs), sequenzielle 
+Netze (LSTM/GRU), multivariate Zeitreihenprognose 
+• Generative AI & LLM-Agenten: Retrieval-Augmented Generation (RAG), Multi-Agenten-Systeme, 
+LangChain, Vektordatenbanken (Chroma), Prompt Engineering, API-Integration (OpenAI), semantische 
+Suche & Embedding-Modelle 
+• Cloud, Data Engineering & MLOps: Amazon Web Services, Google Cloud Platform, Microsoft Azure, Docker, Git/GitHub, 
+CI/CD-Pipelines, Linux, SQL 
+  
+Hochkomplexe Systeme & Domänenexpertise: 
+• Stationäre Brennstoffzellen-Systeme (SOFC): Gesamtanlagensteuerung, Regelungsstrategien, 
+thermodynamische Betriebsoptimierung 
+• Verbrennungsmotoren & Thermomanagement: Ladedruckregelung, transiente Luftsystemdynamik, 
+Drosselklappenansteuerung, verbrauchs- und emissionsoptimierte Betriebsstrategien 
+• Automotive & Embedded Systems: Software-Architektur, Scrum Master (Agile Softwareentwicklung), 
+modellbasierte Funktionsentwicklung (MATLAB/Simulink), ASCET, INCA, MDA, DOORS, Jira 
+  
+Sprachen: 
+• Deutsch (verhandlungssicher, C2), Englisch (fließend, C1), Ungarisch (Muttersprache)  
+  BERUFSPRAXIS   
+seit 01.2027 -  Tech-Sabbatical & Angewandte KI-Produktentwicklung 
+ Eigeninitiierte R&D-Phase (Fokus: Konzeption, Architektur und Deployment eigener KI-Systeme & LLM-Agenten) 
+• Systemarchitektur & LLM-Agenten-Entwicklung: 
+• Konzeption und End-to-End-Entwicklung eines intelligenten Multi-Agenten-Bewerbungsassistenten 
+(LangChain). 
+  
+03.2025 – 12.2026 Vollzeit-Qualifizierung: Deep Learning & AI Engineering 
+Robert Bosch GmbH, Stuttgart-Feuerbach (PS/PJ-SF1) 
+• Selbstgesteuertes, praxisorientiertes Intensivstudium (Gesamtumfang: ca. 3.000+ Stunden): 
+• Erfolgreicher Abschluss hochkarätiger Spezialisierungen von Stanford, DeepLearning.AI, Google Cloud, Microsoft Azure
+und AWS in den Bereichen Machine Learning, Deep Learning, Generative AI (RAG & Agentic AI), Data 
+Engineering und Mathematik. 
+• Meilenstein-Projekte während der Qualifizierungsphase: 
+• Aktive Teilnahme an 28 globalen KI-Wettbewerben und Veröffentlichung von 31 Machine-Learning-
+Lösungen / Analyse-Pipelines (Kaggle). 
+• Auszeichnung: Erhalt der Kaggle-Silbermedaille (Platz 18 von 1.711 Teams, Top 1%) im Jahr 2026 für 
+die hochpräzise und stabile Vorhersage von Rohstoffpreisen mittels Deep Learning. 
+• HealthCare & Computer Vision: Konzeption eines 3D-Deep-Learning-Modells zur Lokalisierung 
+intrakranieller Aneurysmen in multimodalen Bilddaten zur Unterstützung klinischer Früherkennung. 
+• Materialwissenschaften: Entwicklung prädiktiver ML-Regressionsmodelle zur Vorhersage von 
+Polymereigenschaften zur Beschleunigung nachhaltiger Werkstoffforschung. 
+• Wearables & Signalverarbeitung: Klassifikation temporaler Sensordaten am Handgelenk zur 
+Erkennung repetitiver Verhaltensmuster mittels tiefer neuronaler Netze. 
+• Bosch-interne KI-Wettbewerbe & Innovationen: 
+• Konzeption von Machine-Learning-Modellen zur präzisen Vorhersage der Gesamtanlageneffektivität 
+(OEE) einer Fertigungslinie zur datenbasierten Ursachenanalyse von Produktionsverlusten. 
+• Entwicklung eines sequenziellen neuronalen Netzes zur exakten Prädiktion des dynamischen 
+Pedaldruckverlaufs, wodurch die physische Notwendigkeit eines Drucksensors entfällt. 
+  
+01.2022 – 02.2025 SW-Architekt und Scrum Master der Softwareentwicklung für die Ansteuerung 
+stationären Brennstoffzellen-Systeme 
+Robert Bosch GmbH, Stuttgart-Feuerbach (PS-SF/ENS2) 
+• Entwurf und Verantwortung der modularen Software-Architektur für stationäre Brennstoffzellensysteme 
+mit striktem Fokus auf Wartbarkeit, funktionale Sicherheit und Skalierbarkeit. 
+• Führung und Moderation des Entwicklungsteams als Scrum Master zur Sicherstellung termingerechter, 
+qualitativ hochwertiger Software-Releases. 
+• Analyse und Machbarkeitsbewertung des Einsatzes von Machine Learning und Deep-Learning-Algorithmen 
+zur Optimierung zentraler System-Metriken (u. a. Erhöhung der Systemlebensdauer und des 
+Gesamtwirkungsgrads). 
+  
+04.2019 - 12.2021 Systementwickler der Anlagensteuerung für stationäre Brennstoffzellen-Systeme 
+Robert Bosch GmbH, Stuttgart-Feuerbach (PS/PJ-SOFC-ENS1) 
+• Konzeption kathodenseitiger Steuerungs- und Regelungsstrategien (Systemauslegung, Aktorik-/Sensorik) 
+unter Einhaltung strenger Produktspezifikationen und Budgetvorgaben. 
+• Optimierung der Luftförderkonzepte zur Steigerung des Anlagenwirkungsgrades und Verlängerung der 
+Systemlebensdauer.  
+• Koordination und operative Umsetzung der Plattformmigration hin zu modellbasierter 
+Softwareentwicklung (Structured Text Code  MATLAB/Simulink) für hardwareunabhängige Software-
+Releases. 
+  
+01.2016 - 03.2019 Funktionsstrategie-Verantwortlicher für Motorsteuergeräte 
+Robert Bosch GmbH, Schwieberdingen (PS-EC/ESA1) 
+• Technische Kundenbetreuung für internationale Automobilhersteller. 
+• Definition, Ausarbeitung und Absicherung funktionaler Regelungskonzepte der Ladedruckregelung unter 
+Einhaltung automobiler Standards und Prozessmodelle. 
+• Standortübergreifende technische Steuerung und Koordination der Entwicklungsaktivitäten (Deutschland, 
+Österreich, Indien). 
+  
+10.2011 - 12.2015 Funktionsentwickler für Motorsteuergeräte 
+Robert Bosch GmbH, Stuttgart-Feuerbach (DGS-EC/ESA1) 
+• Technische Analyse von Lastenheften, Bewertung kundenspezifischer Anforderungen und 
+Aufwandsabschätzung im Rahmen von Angebots-Erstellungen. 
+• Entwicklung von Softwarefunktionen zur präzisen Ansteuerung der Luftsystemkomponenten (z. B. 
+Drosselklappe) zur Minimierung von Emissionen und Kraftstoffverbrauch. 
+• Funktionsentwicklung zur Signalerfassung ansaugseitiger Sensoren (Drucksensoren, Luftmassenmesser, 
+Feuchtesensoren). 
+  
+10.2008 - 09.2011 Wissenschaftlicher Mitarbeiter / Doktorand 
+Robert Bosch GmbH, Waiblingen (Forschung & Vorausentwicklung CR/APP4) 
+• Forschung an großflächigen, kostengünstigen Sensornetzwerken für Sitzbelegungs- und 
+Gewichtserkennung. 
+• Entwurf, computergestützte Simulation und experimenteller Aufbau rauscharmer analoger Auswerte- und 
+Filterschaltungen. 
+  STUDIUM   
+10.2008 - 09.2011 Doktorand 
+Doktorandenschule der Technischen und Wissenschaftlichen Universität Budapest im Rahmen des 
+Doktorandenprogramms der Robert Bosch GmbH 
+• Studienschwerpunkte: Regelungstechnik, Sensortechnik, Mischsignal-Schaltungen 
+  
+09.2003 - 09.2008 Maschinenbauingenieur 
+Technische und Wissenschaftliche Universität Budapest 
+• Studienschwerpunkte: Mechatronik, Polymertechnik 
+  
+09.1999 - 07.2003 Fachmittelschule in Fachrichtung Maschinenbautechnologie 
+  QUALIFIKATIONEN & AUSZEICHNUNGEN   
+Machine Learning & Deep Learning 
+• Machine Learning & Deep Learning Specializations | Stanford University & DeepLearning.AI | 2025 
+• Advanced Machine Learning on Google Cloud Specialization | Google Cloud | 2026 
+• PyTorch & TensorFlow Professional Certificates | DeepLearning.AI | 2026  
+• TensorFlow: Advanced Techniques & Data and Deployment Specializations | DeepLearning.AI | 2025 
+Generative AI & NLP 
+• Natural Language Processing & Generative Adversarial Networks Specializations | DeepLearning.AI | 2025 
+• RAG and Agentic AI Professional Certificate | IBM | 2026 
+Mathematik & Data Engineering & Cloud 
+• Mathematics for ML and Data Science Specialization | DeepLearning.AI | 2025 
+• Data Engineering & Data Analytics Professional Certificates | Amazon Web Services & DeepLearning.AI | 2026 
+• AI & ML Engineering Professional Certificate | Microsoft Azure | 2026 
+  EHRENAMT & INTERESSEN   
+Ehrenamt Fußballtrainer E-Jugend (U10) 
+Interessen Musik (Klavier / Gitarre), Bergwandern, Reisen 
+  VERÖFFENTLICHUNGEN   
+[1] Pinter, A., Denes, I.: Interface Circuit for Measuring Small Capacitance Changes in Sensor Networks, 
+Science, Measurement & Technology, IET, 9, (5), pp. 570-578, 2015. DOI: 10.1049/iet-smt.2014.0221 
+[2] Pintér, Á.: A Novel Floor Sensor Network Based on Dielectric Electro-Active Polymers, Periodica 
+Polytechnica Mechanical Engineering, 59, (3), pp. 137-142, 2015. DOI: 10.3311/PPme.7998 
+[3] Pintér, Á., Huba, A.: Study of Pressure-Sensitive Materials for Floor Sensor Networks, Periodica 
+Polytechnica Mechanical Engineering, 60, (1), pp. 32-40, 2016. DOI: 10.3311/PPme.8434 
+[4] Pinter, A., Denes, I.: Stability Issues on an Implemented All-Pass Filter Circuitry, Proceedings of World 
+Academy of Science, Engineering and Technology, 6, (3) pp. 614-620, 2012. 
+[5] Pintér, Á.: Nyomásérzékeny szenzoros anyagok karakterizálása (Characterization of pressure sensitive 
+materials), OGÉT XXII. Nemzetközi Gépészeti Találkozó, Nagyszeben, pp. 289-296, 2014. (in Hungarian)
+
+=== ANSCHREIBEN / MOTIVATION DES KANDIDATEN ===
+Über mich: Die Brücke zwischen klassischem Engineering und modernster KI 
+"Innovation entsteht für mich dort, wo tiefes physikalisches Systemverständnis auf 
+datengetriebene Methoden trifft. Mein Ziel ist es, künstliche Intelligenz und moderne 
+Datenarchitekturen nicht nur als Werkzeuge zu verstehen, sondern sie als zentralen Hebel zu 
+nutzen, um Engineering, Fertigungsprozesse und Geschäftsmodelle grundlegend neu zu 
+denken und zukunftssicher zu gestalten." 
+Was ich mitbringe – Auf einen Blick: 
+• 18 Jahre Bosch-Expertise & Systemverständnis: Seit 2008 in anspruchsvollen 
+Entwicklungs-, Funktions- und Architekturrollen bei der Robert Bosch GmbH tätig. 
+Tiefgehendes Verständnis komplexer technischer Systeme (von der Motorsteuerung 
+über stationäre Brennstoffzellen bis hin zu Sensornetzwerken und 
+Signalverarbeitung). 
+• Architekturkompetenz & Agilität: Erfahren als Software-Architekt für komplexe 
+Steuerungssysteme und als Scrum Master in der Koordination interdisziplinärer, 
+internationaler Teams. Ich denke Lösungen konsequent skalierbar, robust und 
+zukunftssicher. 
+• Spezialisierte KI- & Data-Science-Expertise: Fundierte, kontinuierliche Weiterbildung 
+(u. a. Stanford, DeepLearning.AI, Google Cloud, IBM) gepaart mit praktischer 
+Spitzenleistung. Als Kaggle Notebooks Expert habe ich über 27 Data-Science-Projekte 
+veröffentlicht und 2026 eine Silbermedaille bei einem internationalen KI-
+Wettbewerb gewonnen (Platz 18 von 1.711 Teilnehmern). 
+• Technologische Breite: Praktische Erfahrung mit Machine Learning, Deep Learning 
+(TensorFlow, PyTorch), Generative AI (LLMs, RAG, GraphRAG, Agentic AI), 
+Zeitreihenprognosen sowie klassischer Modellbildung (Matlab/Simulink, Python). 
+ 
+Meine Motivation für Ihre Stelle 
+Nach fast zwei Jahrzehnten im klassischen Systems Engineering reizt mich die aktive 
+Mitgestaltung der digitalen Transformation. Ich bringe die seltene Kombination aus 
+domänenspezifischem Ingenieurwissen (Physik, Sensorik, Hardware) und modernster KI-
+Architekturkompetenz (Daten, ML, Software) mit. 
+Egal ob es um die intelligente Optimierung von Fertigungsprozessen, den Aufbau 
+datenbasierter Ökosysteme im Aftermarket oder den Transfer modernster KI-Forschung (wie 
+LLMs und Knowledge Graphs) in die industrielle Praxis geht: Ich brenne darauf, theoretische 
+Ansätze in echten, messbaren geschäftlichen Mehrwert zu übersetzen. 
+Ich freue mich darauf, meine Erfahrung in Ihr interdisziplinäres Team einzubringen, 
+komplexe Probleme strukturiert zu lösen und die Zukunft intelligenter Systeme gemeinsam 
+mit Ihnen zu gestalten.

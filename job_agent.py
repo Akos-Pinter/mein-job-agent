@@ -30,6 +30,7 @@ print(MY_HOME_LOCATION)
 HISTORY_FILE = "history_jobs.json"
 RAW_JOBS_FILE = "raw_jobs.json"
 JOB_LIFETIME_DAYS = 28
+PROFILE_FROM_PDFS = False
 
 # 1. Pydantic-Struktur für das LLM-Output
 class JobMatch(BaseModel):
@@ -117,6 +118,14 @@ def extract_profile_from_pdfs(cv_path="lebenslauf.pdf", cover_letter_path="ansch
         profile_parts.append(f"=== ANSCHREIBEN / MOTIVATION DES KANDIDATEN ===\n{cover_letter_text}")
         
     return "\n\n".join(profile_parts)
+
+def read_extracted_profile(profile_path="profile.txt") -> str:
+    if os.path.exists(profile_path):
+        with open(profile_path, "r", encoding="utf-8") as f:
+            return f.read()
+    else:
+        print(f"ℹ️ Profil '{profile_path}' nicht gefunden.")
+        return ""
 
 # 4.1 Job-Abfrage über RapidAPI JSearch
 async def fetch_jobs_via_jsearch(search_titles: List[str], location: str, distance_km: int = 30, fetch_limit: int = 25) -> Dict[str, Any]:
@@ -815,8 +824,11 @@ async def main():
     ANALYZE_LIMIT = 1 if test_mode else 25
     
     # A. Strikte PDF-Extraktion am Anfang (Lebenslauf + Anschreiben)
-    user_profile = extract_profile_from_pdfs("lebenslauf.pdf", "anschreiben.pdf")
-    
+    if PROFILE_FROM_PDFS:
+        user_profile = extract_profile_from_pdfs("lebenslauf.pdf", "anschreiben.pdf")
+    else:
+        user_profile = read_extracted_profile("profile.txt")
+
     # B. Verlauf laden
     history_data = load_history()
     
