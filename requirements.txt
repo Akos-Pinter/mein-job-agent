@@ -5,3 +5,4 @@ mcp>=1.0.0
 requests
 apify-client
 pypdf
+dotenv
